@@ -103,8 +103,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemId: key_doll
-  itemName: "\u041A\u043B\u044E\u0447"
-  icon: {fileID: 7482667652216324306, guid: 3573d09ac9e379949b041600b9cbbad4, type: 3}
+  itemName: Key
+  icon: {fileID: 21300000, guid: aebd3ec650d8bd64faa4f35e16a3312d, type: 3}
   pickupSFX: {fileID: 0}
 --- !u!58 &-6264862751382739581
 CircleCollider2D:
